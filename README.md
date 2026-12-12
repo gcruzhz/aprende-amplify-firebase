@@ -5,8 +5,8 @@ ejemplos y ejercicios. La propia app es el ejemplo completo: está publicada
 en Amplify Gen 3 y usa su backend (inicio de sesión con correo y contraseña
 + base de datos PostgreSQL) para guardar el avance de cada usuario.
 
+- **Producción:** https://aprende-amplify-firebase.amplify.app
 - **Ambiente de prueba:** https://preview-273f--aprende-amplify-firebase.amplify.app
-- **Producción:** pendiente de publicar.
 
 ## Qué trae
 
