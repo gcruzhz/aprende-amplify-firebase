@@ -1,0 +1,1 @@
+{"name":"aprende-amplify-firebase","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0","dependencies":{"@aws-amplifygen3/backend-client-js":"^1.0.0"},"devDependencies":{"@aws-amplifygen3/auth-js":"^1.0.0","vite":"^8.4.2"}}
